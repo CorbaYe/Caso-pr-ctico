@@ -1,0 +1,44 @@
+====================================================================================================
+3. ¿En qué ruta de windows 10 podemos encontrar la resolución de nombre
+de dominios local? ¿Y en windows 11?
+
+El archivo hosts tanto en la versión de Windows 10 y 11 
+encargado de la resolución local se encuentra en la ruta: 
+C:\Windows\System32\drivers\etc\hosts
+
+====================================================================================================
+4. ¿Cúal o cuáles de las siguientes urls provoca una encriptación de datos
+punto a punto entre el navegador del cliente y el servidor final?
+
+a) http://google.com/
+b) ftp://secure.google.com/ 
+c) https://www.google.es/  <-- Respuesta correcta
+d) secure://google.com/
+e) Ninguna de los anteriores
+
+La unica opción que provoca una encriptación de datos punto a punto es la opción c, ya que usa
+el protocolo HTTPS donde los datos viajan cifrados desde el servidor hasta el cliente 
+evitando posibles ataques o fugas de información.
+
+====================================================================================================
+6. El código de estado de una petición http es 418 ¿Cuál es el problema de
+esta petición?
+
+a) Este código no es válido
+b) El navegador nos indica una redirección a otra url
+c) El código es válido pero es imposible que lo devuelva una conexión a un servidor web <-- Respuesta correcta
+d) Esto no es posible implementarlo en un servidor web
+e) No hay ningún problema es un código válido
+f) Ninguna de las anteriores es válida
+
+La opción correcta en este caso es la C, aunque el código existe y un servidor web no lo puede 
+devolver ya que es un código diseñado para dispositivos IoT, más especificamente una tetera
+ya que un servidor web es un software de transferencia es imposible que se cumpla la condición para arrojar este código.
+
+
+====================================================================================================
+10. ¿Una misma dirección IP en un mismo día y hora puede proceder de más de una persona?
+
+Si, es posible además de que es lo más comun hoy en día debido a NAT. Ejemplo una casa, oficina o universidad
+todos los usuarios salen a internet a través del mismo router, compartiendo una misma dirección ip pública.
+las empresas de internet movil también usan una técnología similar donde muchos usuarios comparten la misma ippública simultaneamente.
